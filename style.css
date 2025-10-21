@@ -1,0 +1,133 @@
+:root {
+  --bg-gradient: linear-gradient(135deg, #fceabb, #f8b500);
+  --card-bg: #ffffff;
+  --accent-color: #ff8a65;
+  --text-color: #333;
+  --radius: 18px;
+  --shadow: 0 10px 25px rgba(0,0,0,0.15);
+  --font: 'Poppins', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg-gradient);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header banner */
+.header .banner {
+  text-align: center;
+  padding: 40px 20px 20px;
+  background: rgba(255,255,255,0.2);
+  border-bottom-left-radius: 50% 10%;
+  border-bottom-right-radius: 50% 10%;
+  color: var(--text-color);
+}
+.header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--accent-color);
+}
+.header p {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* Main Grid Layout */
+.main-grid {
+  display: grid;
+  place-items: center;
+  flex: 1;
+  padding: 20px;
+}
+
+/* Invitation Card */
+.invite-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 400px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.invite-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Card Content */
+.card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Event Banner Image */
+.event-banner img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  height: 150px;
+}
+
+/* Event Details using Grid */
+.event-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  padding: 16px 20px;
+}
+.event-details .detail span {
+  font-weight: 600;
+  color: var(--accent-color);
+}
+.event-details .description {
+  font-weight: 400;
+  color: var(--text-color);
+}
+
+/* RSVP button */
+.rsvp {
+  padding: 0 20px 20px;
+  display: flex;
+  justify-content: center;
+}
+.rsvp-btn {
+  background: var(--accent-color);
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.rsvp-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: var(--text-color);
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .header h1 { font-size: 1.8rem; }
+  .header p { font-size: 1rem; }
+  .event-banner img { height: 120px; }
+  .invite-card { width: 90%; }
+}
